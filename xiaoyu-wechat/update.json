@@ -1,8 +1,8 @@
 {
-  "versionCode": 800,
-  "versionName": "0.1.0-alpha.800",
-  "apkUrl": "https://github.com/zy5120/XiaoyuAndroid-Releases/releases/download/v0.1.0-alpha.800/XiaoyuAndroid-v0.1.0-alpha.800-build800.apk",
+  "versionCode": 802,
+  "versionName": "0.1.0-alpha.802",
+  "apkUrl": "https://github.com/zy5120/XiaoyuAndroid-Releases/releases/download/v0.1.0-alpha.802/XiaoyuAndroid-v0.1.0-alpha.802-build802.apk",
   "forceUpdate": 0,
-  "sha256": "04043f4d15cee30152ac72806cff6140ddfd872d79ea9867584f49beb29080dc",
+  "sha256": "8959baed436ef5b63e1c238f65aeb2fa9dd54e008abd704b7b1f7ca366c50dda",
   "minimumSupportedVersionCode": 737
 }
