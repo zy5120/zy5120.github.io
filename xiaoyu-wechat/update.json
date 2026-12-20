@@ -1,8 +1,8 @@
 {
-  "versionCode": 839,
-  "versionName": "0.1.0-alpha.839",
-  "apkUrl": "https://github.com/zy5120/XiaoyuAndroid-Releases/releases/download/v0.1.0-alpha.839/XiaoyuAndroid-v0.1.0-alpha.839-build839.apk",
+  "versionCode": 840,
+  "versionName": "0.2.0",
+  "apkUrl": "https://github.com/zy5120/XiaoyuAndroid-Releases/releases/download/v0.2.0/XiaoyuAndroid-v0.2.0-build840.apk",
   "forceUpdate": 0,
-  "sha256": "b5e184506313d4114af07df0ba17accde9317f0132fb200e25b1137730bea272",
+  "sha256": "fd292d91b6f3527d7b5cb5e57748739aba756bf95d6d504fd133643d4fc0d9c5",
   "minimumSupportedVersionCode": 737
 }
