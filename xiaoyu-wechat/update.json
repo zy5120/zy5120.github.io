@@ -1,8 +1,8 @@
 {
-  "versionCode": 863,
-  "versionName": "0.5.2",
-  "apkUrl": "https://github.com/zy5120/XiaoyuAndroid-Releases/releases/download/v0.5.2/XiaoyuAndroid-v0.5.2-build863.apk",
+  "versionCode": 864,
+  "versionName": "0.5.3",
+  "apkUrl": "https://github.com/zy5120/XiaoyuAndroid-Releases/releases/download/v0.5.3/XiaoyuAndroid-v0.5.3-build864.apk",
   "forceUpdate": 0,
-  "sha256": "70898bf43d0c3c3d0b751d95f579691279c5323d5751eb62275d3c22e5da056c",
+  "sha256": "ba0b244e389d65d6c873b597eff0f35ddff24eda0c3ef20f607df101160081e6",
   "minimumSupportedVersionCode": 737
 }
