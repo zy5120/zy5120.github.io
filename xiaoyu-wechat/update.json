@@ -1,8 +1,8 @@
 {
-  "versionCode": 858,
-  "versionName": "0.4.5",
-  "apkUrl": "https://github.com/zy5120/XiaoyuAndroid-Releases/releases/download/v0.4.5/XiaoyuAndroid-v0.4.5-build858.apk",
+  "versionCode": 859,
+  "versionName": "0.4.6",
+  "apkUrl": "https://github.com/zy5120/XiaoyuAndroid-Releases/releases/download/v0.4.6/XiaoyuAndroid-v0.4.6-build859.apk",
   "forceUpdate": 0,
-  "sha256": "90f7bc8cba9638800d55092828f12f8e3d58cd482573b224c21185d90aae88ab",
+  "sha256": "3f96415f7760f772a73ed868a90a9b5715ae622d243d69ac3178b46f1bfe200f",
   "minimumSupportedVersionCode": 737
 }
